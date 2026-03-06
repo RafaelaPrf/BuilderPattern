@@ -42,6 +42,12 @@ public class TripPackage {
 		this.spa = spa;
 	}
 
+	/**
+	 * 
+	 * 
+	 * @return destinatia
+	 */
+
 	public String getDestinatie() {
 		return destinatie;
 	}
