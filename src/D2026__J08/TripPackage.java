@@ -76,8 +76,7 @@ public class TripPackage {
 		return tip;
 	}
 
-	
-	//pentru afisare
+	// pentru afisare
 	@Override
 	public String toString() {
 		StringBuilder sb = new StringBuilder();

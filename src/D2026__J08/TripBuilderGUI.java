@@ -139,7 +139,7 @@ public class TripBuilderGUI extends JFrame {
 		int durata = (int) durataSpinner.getValue();
 
 		TripDirector director = new TripDirector(builder);
-		
+
 		TripPackage trip = director.buildTrip(destinatie, transport, durata, activitati, spa);
 
 		resultArea.setText(trip.toString());
